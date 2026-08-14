@@ -1,0 +1,14 @@
+{
+  "name": "family-bell",
+  "version": "2.0.0",
+  "private": true,
+  "description": "呼び出しベル",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}
